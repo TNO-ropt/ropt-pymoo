@@ -12,7 +12,7 @@ from ropt.context import EnOptContext
 
 from ropt_pymoo.pymoo import PyMooBackend
 
-# ruff: file-ignore[boolean-type-hint-positional-argument]
+# ruff: file-ignore[boolean-annotated-positional-parameter]
 
 initial_values = [0.2, 0.0, 0.1]
 
@@ -138,7 +138,7 @@ def test_pymoo_termination(
 @pytest.mark.parametrize(
     ("lower_bounds", "upper_bounds"), [(-np.inf, 0.4), (-0.4, np.inf)]
 )
-def test_pymoo_ineq_nonlinear_constraints(  # ruff: ignore[too-many-positional-arguments]
+def test_pymoo_ineq_nonlinear_constraints(  # ruff: ignore[too-many-positional-parameters]
     config: dict[str, Any],
     lower_bounds: Any,
     upper_bounds: Any,

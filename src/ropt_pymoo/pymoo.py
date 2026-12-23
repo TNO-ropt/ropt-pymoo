@@ -32,7 +32,7 @@ _logger = logging.getLogger("ropt.backend.pymoo")
 
 
 class _Problem(Problem):  # type: ignore[misc]
-    def __init__(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def __init__(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         self,
         n_var: int,
         lower: NDArray[np.float64],
